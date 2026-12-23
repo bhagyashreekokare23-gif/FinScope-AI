@@ -1,0 +1,73 @@
+company,category,question,pages,expected,mode,expected_pages,local_match,hit,recall,reciprocal_rank,found,rank
+TCS,financial,What was consolidated revenue in FY2026?,167,267021,lexical,[167],True,0,0.0,0,"[209, 210, 157, 58, 158]",
+TCS,financial,What was consolidated net profit in FY2025?,167,48797,lexical,[167],True,0,0.0,0,"[231, 229, 179, 232, 192]",
+TCS,financial,What was consolidated operating cash flow in FY2026?,172,52094,lexical,[172],True,0,0.0,0,"[24, 192, 171, 258, 275]",
+TCS,financial,What were consolidated current assets in FY2025?,166,123011,lexical,[166],True,1,1.0,0.5,"[225, 166, 157, 179, 176]",2
+TCS,financial,What were consolidated current liabilities in FY2026?,166,60914,lexical,[166],True,1,1.0,0.5,"[176, 166, 177, 260, 220]",2
+TCS,financial,What was consolidated shareholders equity in FY2026?,166,107240,lexical,[166],True,0,0.0,0,"[197, 157, 196, 238, 175]",
+TCS,financial,How much did consolidated revenue grow from FY2025 to FY2026?,167,4.58%,lexical,[167],True,0,0.0,0,"[161, 36, 209, 210, 163]",
+TCS,financial,What was the consolidated net profit margin in FY2026?,167,18.52%,lexical,[167],True,0,0.0,0,"[8, 231, 229, 179, 5]",
+TCS,narrative,How does TCS reconcile reported and adjusted net income?,35,,lexical,[35],,0,0.0,0,"[304, 221, 221, 294, 91]",
+TCS,narrative,How does TCS manage a volatile global political and economic environment?,62,,lexical,[62],,1,1.0,1.0,"[62, 9, 9, 360, 115]",1
+TCS,narrative,What risks affect the ability to attract and retain top talent?,63,,lexical,[63],,1,1.0,1.0,"[63, 360, 348, 82, 14]",1
+TCS,narrative,How does the company address cyber attacks and data protection and privacy compliance?,"64,66",,lexical,"[64, 66]",,1,1.0,1.0,"[66, 341, 64, 151, 151]",1
+TCS,financial,What was consolidated revenue in FY2026?,167,267021,reranked,[167],True,1,1.0,1.0,"[167, 209, 210, 157, 58]",1
+TCS,financial,What was consolidated net profit in FY2025?,167,48797,reranked,[167],True,1,1.0,1.0,"[167, 167, 231, 229, 179]",1
+TCS,financial,What was consolidated operating cash flow in FY2026?,172,52094,reranked,[172],True,1,1.0,1.0,"[172, 172, 24, 192, 171]",1
+TCS,financial,What were consolidated current assets in FY2025?,166,123011,reranked,[166],True,1,1.0,1.0,"[166, 166, 225, 157, 179]",1
+TCS,financial,What were consolidated current liabilities in FY2026?,166,60914,reranked,[166],True,1,1.0,1.0,"[166, 166, 176, 177, 220]",1
+TCS,financial,What was consolidated shareholders equity in FY2026?,166,107240,reranked,[166],True,1,1.0,1.0,"[166, 166, 197, 157, 196]",1
+TCS,financial,How much did consolidated revenue grow from FY2025 to FY2026?,167,4.58%,reranked,[167],True,1,1.0,1.0,"[167, 161, 36, 209, 210]",1
+TCS,financial,What was the consolidated net profit margin in FY2026?,167,18.52%,reranked,[167],True,1,1.0,1.0,"[167, 167, 8, 231, 229]",1
+TCS,narrative,How does TCS reconcile reported and adjusted net income?,35,,reranked,[35],,0,0.0,0,"[304, 221, 221, 294, 91]",
+TCS,narrative,How does TCS manage a volatile global political and economic environment?,62,,reranked,[62],,1,1.0,1.0,"[62, 9, 9, 360, 115]",1
+TCS,narrative,What risks affect the ability to attract and retain top talent?,63,,reranked,[63],,1,1.0,1.0,"[63, 360, 348, 82, 14]",1
+TCS,narrative,How does the company address cyber attacks and data protection and privacy compliance?,"64,66",,reranked,"[64, 66]",,1,1.0,1.0,"[66, 341, 64, 151, 151]",1
+Infosys,financial,What was consolidated revenue in FY2026?,287,178650,lexical,[287],True,0,0.0,0,"[174, 275, 275, 78, 81]",
+Infosys,financial,What was consolidated net profit in FY2025?,287,26750,lexical,[287],True,0,0.0,0,"[174, 81, 275, 337, 335]",
+Infosys,financial,What was consolidated operating cash flow in FY2026?,294,33986,lexical,[294],True,1,1.0,0.5,"[320, 294, 38, 174, 216]",2
+Infosys,financial,What were consolidated current assets in FY2025?,285,97099,lexical,[285],True,1,1.0,0.5,"[174, 285, 207, 207, 251]",2
+Infosys,financial,What were consolidated current liabilities in FY2026?,286,52322,lexical,[286],True,1,1.0,0.5,"[174, 286, 208, 251, 286]",2
+Infosys,financial,What was consolidated shareholders equity in FY2026?,286,92852,lexical,[286],True,0,0.0,0,"[174, 275, 275, 242, 276]",
+Infosys,financial,How much did consolidated revenue grow from FY2025 to FY2026?,287,9.61%,lexical,[287],True,0,0.0,0,"[174, 38, 281, 199, 275]",
+Infosys,financial,What was the consolidated net profit margin in FY2026?,287,16.50%,lexical,[287],True,0,0.0,0,"[174, 81, 275, 81, 337]",
+Infosys,narrative,How did the Labour Codes affect operating margin?,81,,lexical,[81],,1,1.0,0.2,"[256, 336, 79, 33, 81]",5
+Infosys,narrative,What risk categories does the enterprise risk management framework use?,130,,lexical,[130],,1,1.0,0.3333333333333333,"[74, 131, 130, 130, 108]",3
+Infosys,narrative,What emerging risks arise from artificial intelligence?,133,,lexical,[133],,1,1.0,0.5,"[19, 133, 86, 130, 130]",2
+Infosys,narrative,What emerging AI risks and cybersecurity and data privacy safeguards are discussed?,"133,134",,lexical,"[133, 134]",,1,0.5,0.5,"[192, 134, 134, 147, 148]",2
+Infosys,financial,What was consolidated revenue in FY2026?,287,178650,reranked,[287],True,1,1.0,1.0,"[287, 174, 275, 275, 78]",1
+Infosys,financial,What was consolidated net profit in FY2025?,287,26750,reranked,[287],True,1,1.0,1.0,"[287, 287, 174, 81, 275]",1
+Infosys,financial,What was consolidated operating cash flow in FY2026?,294,33986,reranked,[294],True,1,1.0,1.0,"[294, 294, 320, 38, 174]",1
+Infosys,financial,What were consolidated current assets in FY2025?,285,97099,reranked,[285],True,1,1.0,0.5,"[174, 285, 207, 207, 251]",2
+Infosys,financial,What were consolidated current liabilities in FY2026?,286,52322,reranked,[286],True,1,1.0,0.5,"[174, 286, 208, 251, 286]",2
+Infosys,financial,What was consolidated shareholders equity in FY2026?,286,92852,reranked,[286],True,0,0.0,0,"[174, 275, 275, 242, 276]",
+Infosys,financial,How much did consolidated revenue grow from FY2025 to FY2026?,287,9.61%,reranked,[287],True,1,1.0,1.0,"[287, 174, 38, 281, 275]",1
+Infosys,financial,What was the consolidated net profit margin in FY2026?,287,16.50%,reranked,[287],True,1,1.0,1.0,"[287, 287, 174, 81, 275]",1
+Infosys,narrative,How did the Labour Codes affect operating margin?,81,,reranked,[81],,0,0.0,0,"[287, 256, 336, 79, 33]",
+Infosys,narrative,What risk categories does the enterprise risk management framework use?,130,,reranked,[130],,1,1.0,0.3333333333333333,"[74, 131, 130, 130, 108]",3
+Infosys,narrative,What emerging risks arise from artificial intelligence?,133,,reranked,[133],,1,1.0,0.5,"[19, 133, 86, 130, 130]",2
+Infosys,narrative,What emerging AI risks and cybersecurity and data privacy safeguards are discussed?,"133,134",,reranked,"[133, 134]",,1,0.5,0.5,"[192, 134, 134, 147, 148]",2
+Asian Paints,financial,What was consolidated revenue in FY2026?,260,35583.54,lexical,[260],True,1,1.0,0.2,"[228, 10, 238, 228, 260]",5
+Asian Paints,financial,What was consolidated net profit in FY2025?,233,3709.71,lexical,[233],True,0,0.0,0,"[229, 279, 278, 280, 279]",
+Asian Paints,financial,What was consolidated operating cash flow in FY2026?,235,7088.18,lexical,[235],True,0,0.0,0,"[240, 191, 240, 265, 239]",
+Asian Paints,financial,What were consolidated current assets in FY2025?,232,16991.68,lexical,[232],True,0,0.0,0,"[220, 241, 282, 278, 262]",
+Asian Paints,financial,What were consolidated current liabilities in FY2026?,232,9137.03,lexical,[232],True,1,1.0,0.2,"[241, 220, 187, 236, 232]",5
+Asian Paints,financial,What was consolidated shareholders equity in FY2026?,232,21371.59,lexical,[232],True,0,0.0,0,"[253, 253, 200, 151, 200]",
+Asian Paints,financial,How much did consolidated revenue grow from FY2025 to FY2026?,260,4.95%,lexical,[260],True,0,0.0,0,"[230, 229, 144, 228, 115]",
+Asian Paints,financial,What was the consolidated net profit margin in FY2026?,233,12.35%,lexical,[233],True,0,0.0,0,"[32, 32, 229, 279, 278]",
+Asian Paints,narrative,How did Weatherseal perform across channels?,27,,lexical,[27],,1,1.0,0.3333333333333333,"[110, 144, 27, 109, 171]",3
+Asian Paints,narrative,Which region led international segment revenue growth?,29,,lexical,[29],,1,1.0,0.2,"[28, 30, 31, 19, 29]",5
+Asian Paints,narrative,How does the company mitigate physical and transition climate risks?,36,,lexical,[36],,1,1.0,0.5,"[61, 36, 36, 212, 287]",2
+Asian Paints,narrative,How does management handle plant safety and large capex execution risks?,"38,39",,lexical,"[38, 39]",,1,0.5,1.0,"[39, 39, 44, 35, 35]",1
+Asian Paints,financial,What was consolidated revenue in FY2026?,260,35583.54,reranked,[260],True,1,1.0,0.2,"[228, 10, 238, 228, 260]",5
+Asian Paints,financial,What was consolidated net profit in FY2025?,233,3709.71,reranked,[233],True,1,1.0,1.0,"[233, 233, 229, 279, 278]",1
+Asian Paints,financial,What was consolidated operating cash flow in FY2026?,235,7088.18,reranked,[235],True,1,1.0,1.0,"[235, 235, 240, 191, 240]",1
+Asian Paints,financial,What were consolidated current assets in FY2025?,232,16991.68,reranked,[232],True,0,0.0,0,"[220, 241, 282, 278, 262]",
+Asian Paints,financial,What were consolidated current liabilities in FY2026?,232,9137.03,reranked,[232],True,1,1.0,0.25,"[241, 220, 236, 232]",4
+Asian Paints,financial,What was consolidated shareholders equity in FY2026?,232,21371.59,reranked,[232],True,1,1.0,1.0,"[232, 232, 253, 253, 200]",1
+Asian Paints,financial,How much did consolidated revenue grow from FY2025 to FY2026?,260,4.95%,reranked,[260],True,0,0.0,0,"[230, 229, 144, 228, 115]",
+Asian Paints,financial,What was the consolidated net profit margin in FY2026?,233,12.35%,reranked,[233],True,1,1.0,1.0,"[233, 233, 32, 32, 229]",1
+Asian Paints,narrative,How did Weatherseal perform across channels?,27,,reranked,[27],,1,1.0,0.3333333333333333,"[110, 144, 27, 109, 171]",3
+Asian Paints,narrative,Which region led international segment revenue growth?,29,,reranked,[29],,1,1.0,0.2,"[28, 30, 31, 19, 29]",5
+Asian Paints,narrative,How does the company mitigate physical and transition climate risks?,36,,reranked,[36],,1,1.0,0.5,"[61, 36, 36, 212, 287]",2
+Asian Paints,narrative,How does management handle plant safety and large capex execution risks?,"38,39",,reranked,"[38, 39]",,1,0.5,1.0,"[39, 39, 44, 35, 35]",1

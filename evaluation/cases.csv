@@ -1,0 +1,37 @@
+company,category,question,pages,expected
+TCS,financial,What was consolidated revenue in FY2026?,167,267021
+TCS,financial,What was consolidated net profit in FY2025?,167,48797
+TCS,financial,What was consolidated operating cash flow in FY2026?,172,52094
+TCS,financial,What were consolidated current assets in FY2025?,166,123011
+TCS,financial,What were consolidated current liabilities in FY2026?,166,60914
+TCS,financial,What was consolidated shareholders equity in FY2026?,166,107240
+TCS,financial,How much did consolidated revenue grow from FY2025 to FY2026?,167,4.58%
+TCS,financial,What was the consolidated net profit margin in FY2026?,167,18.52%
+TCS,narrative,How does TCS reconcile reported and adjusted net income?,35,
+TCS,narrative,How does TCS manage a volatile global political and economic environment?,62,
+TCS,narrative,What risks affect the ability to attract and retain top talent?,63,
+TCS,narrative,How does the company address cyber attacks and data protection and privacy compliance?,"64,66",
+Infosys,financial,What was consolidated revenue in FY2026?,287,178650
+Infosys,financial,What was consolidated net profit in FY2025?,287,26750
+Infosys,financial,What was consolidated operating cash flow in FY2026?,294,33986
+Infosys,financial,What were consolidated current assets in FY2025?,285,97099
+Infosys,financial,What were consolidated current liabilities in FY2026?,286,52322
+Infosys,financial,What was consolidated shareholders equity in FY2026?,286,92852
+Infosys,financial,How much did consolidated revenue grow from FY2025 to FY2026?,287,9.61%
+Infosys,financial,What was the consolidated net profit margin in FY2026?,287,16.50%
+Infosys,narrative,How did the Labour Codes affect operating margin?,81,
+Infosys,narrative,What risk categories does the enterprise risk management framework use?,130,
+Infosys,narrative,What emerging risks arise from artificial intelligence?,133,
+Infosys,narrative,What emerging AI risks and cybersecurity and data privacy safeguards are discussed?,"133,134",
+Asian Paints,financial,What was consolidated revenue in FY2026?,260,35583.54
+Asian Paints,financial,What was consolidated net profit in FY2025?,233,3709.71
+Asian Paints,financial,What was consolidated operating cash flow in FY2026?,235,7088.18
+Asian Paints,financial,What were consolidated current assets in FY2025?,232,16991.68
+Asian Paints,financial,What were consolidated current liabilities in FY2026?,232,9137.03
+Asian Paints,financial,What was consolidated shareholders equity in FY2026?,232,21371.59
+Asian Paints,financial,How much did consolidated revenue grow from FY2025 to FY2026?,260,4.95%
+Asian Paints,financial,What was the consolidated net profit margin in FY2026?,233,12.35%
+Asian Paints,narrative,How did Weatherseal perform across channels?,27,
+Asian Paints,narrative,Which region led international segment revenue growth?,29,
+Asian Paints,narrative,How does the company mitigate physical and transition climate risks?,36,
+Asian Paints,narrative,How does management handle plant safety and large capex execution risks?,"38,39",

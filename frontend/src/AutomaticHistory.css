@@ -1,0 +1,28 @@
+.ah {min-width:0;overflow-wrap:anywhere;font-size:14px;font-variant-numeric:tabular-nums}
+.ah h2 {font-size:clamp(20px,2vw,26px);letter-spacing:-.6px;margin:15px 0 7px}
+.ah h3 {margin:0;font-size:16px}
+.ah p,.ah small {font-size:13px;color:#53657d;line-height:1.6;margin:6px 0 14px}
+.ah-head,.ah-factor {display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.ah-head span:first-child {border-radius:7px;background:#e2f6ef;color:#126757;font-weight:700;font-size:11px;letter-spacing:.07em;padding:7px 10px;text-transform:uppercase}
+.ah-head span:last-child {font-size:12px;color:#53657d}
+.ah-grid {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,325px),1fr));gap:22px;margin:22px 0}
+.ah button {background:#edf2ff;color:#2149bc;border:1px solid transparent;border-radius:8px;padding:10px}
+.ah .ah-row {display:grid;grid-template-columns:auto minmax(0,1fr) auto 47px;align-items:center;gap:8px;font-size:12px;color:#192943;background:white;width:100%;padding:9px 6px}
+.ah .ah-row:hover,.ah .ah-row[aria-pressed=true] {background:#eef3ff;border-color:#afc2f4}
+.ah-meter {height:10px;background:#e6ebf3;position:relative;border-radius:4px}
+.ah-meter span {display:block;height:100%;border-radius:4px}
+.ah-meter i {position:absolute;top:-4px;bottom:-4px;border-left:1px dashed #27334c}
+.ah-detail,.ah-source {background:#f4f7fc;padding:18px;border-radius:12px}
+.ah-factor {justify-content:space-between;border-top:1px solid #dfe6f2;padding:11px 0;font-size:13px}
+.ah-factor small {display:block;margin:3px 0}
+.ah-source {background:#f1f8f7}
+.ah-source a,.ah summary {color:#204ab7;font-weight:600;cursor:pointer;margin-right:8px}
+.ah-scroll {overflow:auto}
+.ah table {width:100%;min-width:380px;border-collapse:collapse;margin-top:12px;font-size:13px}
+.ah td,.ah th {text-align:right;padding:9px 6px;border-top:1px solid #d4e6e6}
+.ah td:first-child,.ah th:first-child {text-align:left}
+.ah-wrap {margin-bottom:20px}
+.ah-wrap>details {margin-top:15px}
+.ah-wrap>details>summary {color:#355599;font-size:13px;font-weight:600;cursor:pointer;padding:8px}
+.ah-wrap>details[open]>summary {margin-bottom:10px}
+.ah-link {background:#edf3ff;color:#254fce;border:1px solid #cbd7f6;border-radius:9px;padding:11px 15px;margin-bottom:16px;font-size:13px;font-weight:600}

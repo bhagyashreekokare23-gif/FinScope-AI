@@ -1,0 +1,52 @@
+.app-container {background:#f4f6fa;color:#172640}
+.sidebar {position:sticky;top:0;height:100vh;overflow-y:auto}
+.nav-item {font-size:13px;color:#42526c}
+.topbar-actions select, .upload-controls input[aria-label], .lab :is(input,select,textarea) {font:inherit;font-size:13px;color:#152848;padding:11px;border:1px solid #d9e0ec;border-radius:9px;background:#fff;max-width:100%}
+.topbar-actions select {max-width:min(32vw,340px)}
+.upload-controls input[aria-label] {width:148px}
+.upload-controls {flex-wrap:wrap}
+.shade {display:none}
+.welcome-section {flex-wrap:wrap}
+.welcome-description {overflow-wrap:anywhere;color:#526582}
+.welcome-section>div, .dashboard-content, .lab, .lab>* {min-width:0}
+.lab, .revenue-bars {font-variant-numeric:tabular-nums;line-height:1.5;font-size:14px}
+.lab h2 {font-size:22px;letter-spacing:-.7px;margin:9px 0 2px;overflow-wrap:anywhere}
+.lab h3 {font-size:15px;margin:13px 0}
+.lab p, .revenue-bars p, .lab small {color:#536580;font-size:13px;line-height:1.65;overflow-wrap:anywhere}
+.lab small {font-size:12px}
+.lab label {display:block;font-weight:600;color:#394e6a;font-size:12px}
+.lab :is(select,input:not([type=file]),textarea) {display:block;width:100%;font-weight:400;margin:6px 0 14px}
+.lab textarea {resize:vertical;line-height:1.7;font-family:Consolas,monospace}
+.lab fieldset {padding:0;margin:15px 0 20px;border:0;min-width:0}
+.lab button {border:0;background:#254fce;color:white;font-size:13px;padding:10px 15px;border-radius:9px;font-weight:600}
+.lab button:hover {filter:brightness(.94)}
+.lab button:disabled {opacity:.6}
+.lab .chip {font-size:11px;font-weight:700;letter-spacing:.55px;color:#155d63;background:#dff6f0;padding:6px 11px;border-radius:7px;text-transform:uppercase;display:inline-block}
+.spread,.report-row {display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.report-row {padding:14px 0;border-top:1px solid #e3eaf2;overflow-wrap:anywhere}
+.report-row>div {flex:1 1 230px}
+.lab a {color:#2355b9}
+.twins,.scorecards {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:16px 0}
+.scorecards {grid-template-columns:repeat(auto-fit,minmax(155px,1fr))}
+.soft {background:#f2f6fc;padding:16px;border-radius:12px}
+.company-box {border-top:3px solid #385ae2}
+.company-box+.company-box {border-top-color:#068578}
+.company-box p {margin-bottom:0}
+.scroll {overflow:auto}
+.lab table {width:100%;border-collapse:collapse;min-width:575px;margin-top:12px;font-size:13px}
+.lab th,.lab td {padding:15px 12px;text-align:right;border-bottom:1px solid #e8edf5;max-width:320px;overflow-wrap:anywhere}
+.lab tr>:first-child {text-align:left}
+.lab th {font-weight:600}
+.lab thead {background:#f5f8fd;color:#465876}
+.lab td a {font-size:11px}
+.track {height:7px;background:#e9eef6;border-radius:10px;margin:8px 0 0;overflow:hidden;min-width:68px}
+.track i {height:100%;display:block;border-radius:10px}
+.revenue-bars section {margin-top:27px}
+.revenue-bars .track {height:17px}
+.lab .year-row {display:flex;width:100%;align-items:center;gap:10px;background:white;color:#233654;font-size:12px;padding:10px 5px}
+.lab .year-row[aria-pressed=true] {background:#edf2ff}
+.year-row .track {flex:1;margin:0}
+.lab [role=alert] {background:#fff2df;color:#8d470e;padding:14px;border-radius:9px}
+.sample summary {cursor:pointer;color:#3256ac;font-size:14px;font-weight:600;margin-bottom:12px}
+.metric-card h2 {font-size:clamp(18px,1.6vw,26px);overflow-wrap:anywhere}
+@media(max-width:870px){.twins {grid-template-columns:1fr}.sidebar {position:fixed;z-index:10}.shade {position:fixed;display:block;inset:0;z-index:9;border:0;background:#12244455}.breadcrumb{display:none}.topbar-actions select{max-width:52vw}.dashboard-content{padding:20px 14px}.panel{padding:15px}}

@@ -1,0 +1,14 @@
+{
+  "TCS": {
+    "filename": "TCS_Annual_Report_2025-26.pdf",
+    "sha256": "e63271f157389386caac416cb70d2443b3e864ba35053706135a879d0aaba691"
+  },
+  "Infosys": {
+    "filename": "infosys-ar-26.pdf",
+    "sha256": "602f04ec2abfacbf28ca8ff6e592db51942c620af4c12287d3a717edb6cd078f"
+  },
+  "Asian Paints": {
+    "filename": "Asian-Paints-rev-ar-25-26.pdf",
+    "sha256": "7942f47f19840fb48002729b245fc8477a022717fbddc4cd863e5a8eb2586359"
+  }
+}

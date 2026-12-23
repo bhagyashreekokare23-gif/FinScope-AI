@@ -1,0 +1,1411 @@
+[
+  {
+    "company": "TCS",
+    "filename": "TCS FY2026",
+    "analysis": {
+      "success": true,
+      "message": "Report financial analysis completed.",
+      "statement_scope": "consolidated",
+      "currency": "INR",
+      "reporting_unit": "crore",
+      "reporting_multiplier": 10000000,
+      "comparison_compatibility": {
+        "currency": "inr",
+        "reporting_unit": "crore",
+        "reporting_multiplier": 10000000.0
+      },
+      "previous_year": {
+        "financial_year": 2025,
+        "financial_data": {
+          "current_assets": 123011.0,
+          "total_equity": 95771.0,
+          "operating_profit": null,
+          "revenue": 255324.0,
+          "profit_attributable_to_shareholders": 48553.0,
+          "net_profit": 48797.0,
+          "total_debt": null,
+          "current_liabilities": 53001.0,
+          "operating_cash_flow": 48908.0,
+          "total_assets": 159629.0,
+          "shareholders_equity": 94756.0
+        },
+        "sources": {
+          "current_assets": {
+            "page_number": 166,
+            "table_number": null,
+            "label": "Total current assets",
+            "source": "page_text_fallback",
+            "verified": false,
+            "confidence": "high",
+            "confidence_reason": "exact_label_primary_statement",
+            "validation_status": "unverified",
+            "warnings": [],
+            "currency": "INR",
+            "reporting_unit": "crore",
+            "reporting_multiplier": 10000000
+          },
+          "current_liabilities": {
+            "page_number": 166,
+            "table_number": null,
+            "label": "Total current liabilities",
+            "source": "page_text_fallback",
+            "verified": false,
+            "confidence": "high",
+            "confidence_reason": "exact_label_primary_statement",
+            "validation_status": "unverified",
+            "warnings": [],
+            "currency": "INR",
+            "reporting_unit": "crore",
+            "reporting_multiplier": 10000000
+          },
+          "net_profit": {
+            "page_number": 167,
+            "table_number": null,
+            "label": "PROFIT FOR THE YEAR",
+            "source": "page_text_fallback",
+            "verified": false,
+            "confidence": "high",
+            "confidence_reason": "exact_label_primary_statement",
+            "validation_status": "unverified",
+            "warnings": [],
+            "currency": "INR",
+            "reporting_unit": "crore",
+            "reporting_multiplier": 10000000
+          },
+          "operating_cash_flow": {
+            "page_number": 172,
+            "table_number": null,
+            "label": "Net cash flows generated from operating activities",
+            "source": "page_text_fallback",
+            "verified": false,
+            "confidence": "high",
+            "confidence_reason": "exact_label_primary_statement",
+            "validation_status": "unverified",
+            "warnings": [],
+            "currency": "INR",
+            "reporting_unit": "crore",
+            "reporting_multiplier": 10000000
+          },
+          "profit_attributable_to_shareholders": {
+            "page_number": 167,
+            "table_number": null,
+            "label": "Shareholders of the Company",
+            "source": "page_text_fallback",
+            "verified": false,
+            "confidence": "high",
+            "confidence_reason": "exact_label_primary_statement",
+            "validation_status": "unverified",
+            "warnings": [],
+            "currency": "INR",
+            "reporting_unit": "crore",
+            "reporting_multiplier": 10000000
+          },
+          "revenue": {
+            "page_number": 167,
+            "table_number": null,
+            "label": "Revenue from operations",
+            "source": "page_text_fallback",
+            "verified": false,
+            "confidence": "high",
+            "confidence_reason": "exact_label_primary_statement",
+            "validation_status": "unverified",
+            "warnings": [],
+            "currency": "INR",
+            "reporting_unit": "crore",
+            "reporting_multiplier": 10000000
+          },
+          "shareholders_equity": {
+            "page_number": 166,
+            "table_number": null,
+            "label": "Equity attributable to shareholders of the Company",
+            "source": "page_text_fallback",
+            "verified": false,
+            "confidence": "high",
+            "confidence_reason": "exact_label_primary_statement",
+            "validation_status": "unverified",
+            "warnings": [],
+            "currency": "INR",
+            "reporting_unit": "crore",
+            "reporting_multiplier": 10000000
+          },
+          "total_assets": {
+            "page_number": 166,
+            "table_number": null,
+            "label": "TOTAL ASSETS",
+            "source": "page_text_fallback",
+            "verified": false,
+            "confidence": "high",
+            "confidence_reason": "exact_label_primary_statement",
+            "validation_status": "unverified",
+            "warnings": [],
+            "currency": "INR",
+            "reporting_unit": "crore",
+            "reporting_multiplier": 10000000
+          },
+          "total_equity": {
+            "page_number": 166,
+            "table_number": null,
+            "label": "Total equity",
+            "source": "page_text_fallback",
+            "verified": false,
+            "confidence": "high",
+            "confidence_reason": "exact_label_primary_statement",
+            "validation_status": "unverified",
+            "warnings": [],
+            "currency": "INR",
+            "reporting_unit": "crore",
+            "reporting_multiplier": 10000000
+          }
+        }
+      },
+      "current_year": {
+        "financial_year": 2026,
+        "financial_data": {
+          "current_assets": 135705.0,
+          "total_equity": 108478.0,
+          "operating_profit": null,
+          "revenue": 267021.0,
+          "profit_attributable_to_shareholders": 49210.0,
+          "net_profit": 49454.0,
+          "total_debt": null,
+          "current_liabilities": 60914.0,
+          "operating_cash_flow": 52094.0,
+          "total_assets": 182372.0,
+          "shareholders_equity": 107240.0
+        },
+        "sources": {
+          "current_assets": {
+            "page_number": 166,
+            "table_number": null,
+            "label": "Total current assets",
+            "source": "page_text_fallback",
+            "verified": false,
+            "confidence": "high",
+            "confidence_reason": "exact_label_primary_statement",
+            "validation_status": "unverified",
+            "warnings": [],
+            "currency": "INR",
+            "reporting_unit": "crore",
+            "reporting_multiplier": 10000000
+          },
+          "current_liabilities": {
+            "page_number": 166,
+            "table_number": null,
+            "label": "Total current liabilities",
+            "source": "page_text_fallback",
+            "verified": false,
+            "confidence": "high",
+            "confidence_reason": "exact_label_primary_statement",
+            "validation_status": "unverified",
+            "warnings": [],
+            "currency": "INR",
+            "reporting_unit": "crore",
+            "reporting_multiplier": 10000000
+          },
+          "net_profit": {
+            "page_number": 167,
+            "table_number": null,
+            "label": "PROFIT FOR THE YEAR",
+            "source": "page_text_fallback",
+            "verified": false,
+            "confidence": "high",
+            "confidence_reason": "exact_label_primary_statement",
+            "validation_status": "unverified",
+            "warnings": [],
+            "currency": "INR",
+            "reporting_unit": "crore",
+            "reporting_multiplier": 10000000
+          },
+          "operating_cash_flow": {
+            "page_number": 172,
+            "table_number": null,
+            "label": "Net cash flows generated from operating activities",
+            "source": "page_text_fallback",
+            "verified": false,
+            "confidence": "high",
+            "confidence_reason": "exact_label_primary_statement",
+            "validation_status": "unverified",
+            "warnings": [],
+            "currency": "INR",
+            "reporting_unit": "crore",
+            "reporting_multiplier": 10000000
+          },
+          "profit_attributable_to_shareholders": {
+            "page_number": 167,
+            "table_number": null,
+            "label": "Shareholders of the Company",
+            "source": "page_text_fallback",
+            "verified": false,
+            "confidence": "high",
+            "confidence_reason": "exact_label_primary_statement",
+            "validation_status": "unverified",
+            "warnings": [],
+            "currency": "INR",
+            "reporting_unit": "crore",
+            "reporting_multiplier": 10000000
+          },
+          "revenue": {
+            "page_number": 167,
+            "table_number": null,
+            "label": "Revenue from operations",
+            "source": "page_text_fallback",
+            "verified": false,
+            "confidence": "high",
+            "confidence_reason": "exact_label_primary_statement",
+            "validation_status": "unverified",
+            "warnings": [],
+            "currency": "INR",
+            "reporting_unit": "crore",
+            "reporting_multiplier": 10000000
+          },
+          "shareholders_equity": {
+            "page_number": 166,
+            "table_number": null,
+            "label": "Equity attributable to shareholders of the Company",
+            "source": "page_text_fallback",
+            "verified": false,
+            "confidence": "high",
+            "confidence_reason": "exact_label_primary_statement",
+            "validation_status": "unverified",
+            "warnings": [],
+            "currency": "INR",
+            "reporting_unit": "crore",
+            "reporting_multiplier": 10000000
+          },
+          "total_assets": {
+            "page_number": 166,
+            "table_number": null,
+            "label": "TOTAL ASSETS",
+            "source": "page_text_fallback",
+            "verified": false,
+            "confidence": "high",
+            "confidence_reason": "exact_label_primary_statement",
+            "validation_status": "unverified",
+            "warnings": [],
+            "currency": "INR",
+            "reporting_unit": "crore",
+            "reporting_multiplier": 10000000
+          },
+          "total_equity": {
+            "page_number": 166,
+            "table_number": null,
+            "label": "Total equity",
+            "source": "page_text_fallback",
+            "verified": false,
+            "confidence": "high",
+            "confidence_reason": "exact_label_primary_statement",
+            "validation_status": "unverified",
+            "warnings": [],
+            "currency": "INR",
+            "reporting_unit": "crore",
+            "reporting_multiplier": 10000000
+          }
+        }
+      },
+      "indicators": {
+        "revenue_growth": 4.58,
+        "net_profit_margin": 18.52,
+        "operating_profit_margin": null,
+        "current_ratio": 2.23,
+        "debt_to_equity_ratio": null,
+        "operating_cash_flow_ratio": 0.86,
+        "return_on_equity": 48.72,
+        "return_on_assets": 28.92,
+        "net_profit_growth": 1.35,
+        "asset_growth": 14.25,
+        "operating_cash_flow_growth": 6.51
+      },
+      "risk_checks": [
+        {
+          "risk": "Revenue Decline",
+          "status": "normal",
+          "observation": "No year-on-year revenue decline detected."
+        },
+        {
+          "risk": "Profitability Deterioration",
+          "status": "warning",
+          "observation": "Net profit margin decreased compared with the previous year."
+        },
+        {
+          "risk": "Rising Leverage",
+          "status": "insufficient_data",
+          "observation": "Valid debt and positive equity data for both years is required."
+        },
+        {
+          "risk": "Cash-Flow Weakness",
+          "status": "warning",
+          "observation": "Operating cash flow is negative or below current liabilities."
+        }
+      ],
+      "risk_summary": {
+        "warnings": 2,
+        "normal": 1,
+        "insufficient_data": 1
+      },
+      "data_quality": {
+        "unverified_metrics": [
+          {
+            "financial_year": 2025,
+            "metric": "current_assets",
+            "page_number": 166
+          },
+          {
+            "financial_year": 2025,
+            "metric": "current_liabilities",
+            "page_number": 166
+          },
+          {
+            "financial_year": 2025,
+            "metric": "net_profit",
+            "page_number": 167
+          },
+          {
+            "financial_year": 2025,
+            "metric": "operating_cash_flow",
+            "page_number": 172
+          },
+          {
+            "financial_year": 2025,
+            "metric": "profit_attributable_to_shareholders",
+            "page_number": 167
+          },
+          {
+            "financial_year": 2025,
+            "metric": "revenue",
+            "page_number": 167
+          },
+          {
+            "financial_year": 2025,
+            "metric": "shareholders_equity",
+            "page_number": 166
+          },
+          {
+            "financial_year": 2025,
+            "metric": "total_assets",
+            "page_number": 166
+          },
+          {
+            "financial_year": 2025,
+            "metric": "total_equity",
+            "page_number": 166
+          },
+          {
+            "financial_year": 2026,
+            "metric": "current_assets",
+            "page_number": 166
+          },
+          {
+            "financial_year": 2026,
+            "metric": "current_liabilities",
+            "page_number": 166
+          },
+          {
+            "financial_year": 2026,
+            "metric": "net_profit",
+            "page_number": 167
+          },
+          {
+            "financial_year": 2026,
+            "metric": "operating_cash_flow",
+            "page_number": 172
+          },
+          {
+            "financial_year": 2026,
+            "metric": "profit_attributable_to_shareholders",
+            "page_number": 167
+          },
+          {
+            "financial_year": 2026,
+            "metric": "revenue",
+            "page_number": 167
+          },
+          {
+            "financial_year": 2026,
+            "metric": "shareholders_equity",
+            "page_number": 166
+          },
+          {
+            "financial_year": 2026,
+            "metric": "total_assets",
+            "page_number": 166
+          },
+          {
+            "financial_year": 2026,
+            "metric": "total_equity",
+            "page_number": 166
+          }
+        ],
+        "missing_metrics": [
+          "operating_profit",
+          "total_debt"
+        ],
+        "missing_metrics_by_year": {
+          "previous_year": [
+            "operating_profit",
+            "total_debt"
+          ],
+          "current_year": [
+            "operating_profit",
+            "total_debt"
+          ]
+        },
+        "available_metrics": {
+          "previous_year": [
+            "current_assets",
+            "total_equity",
+            "revenue",
+            "profit_attributable_to_shareholders",
+            "net_profit",
+            "current_liabilities",
+            "operating_cash_flow",
+            "total_assets",
+            "shareholders_equity"
+          ],
+          "current_year": [
+            "current_assets",
+            "total_equity",
+            "revenue",
+            "profit_attributable_to_shareholders",
+            "net_profit",
+            "current_liabilities",
+            "operating_cash_flow",
+            "total_assets",
+            "shareholders_equity"
+          ]
+        },
+        "metric_coverage": {
+          "previous_year": {
+            "available": 9,
+            "total": 11
+          },
+          "current_year": {
+            "available": 9,
+            "total": 11
+          }
+        },
+        "excluded_incompatible_records": [],
+        "extraction_status": "completed_with_table_data"
+      }
+    },
+    "cases": [
+      {
+        "question": "What was the consolidated revenue from operations in FY2026?",
+        "pages": [
+          167
+        ],
+        "expected": "267021"
+      },
+      {
+        "question": "What was consolidated net profit in FY2026?",
+        "pages": [
+          167
+        ],
+        "expected": "49454"
+      },
+      {
+        "question": "What was consolidated operating cash flow in FY2026?",
+        "pages": [
+          172
+        ],
+        "expected": "52094"
+      },
+      {
+        "question": "How much did consolidated revenue grow from FY2025 to FY2026?",
+        "pages": [
+          167
+        ],
+        "expected": "4.58%"
+      },
+      {
+        "question": "What were total consolidated current assets at March 31, 2026?",
+        "pages": [
+          166
+        ],
+        "expected": ""
+      }
+    ],
+    "benchmark": {
+      "mode": "lexical",
+      "k": 5,
+      "count": 5,
+      "results": [
+        {
+          "question": "What was the consolidated revenue from operations in FY2026?",
+          "expected_pages": [
+            167
+          ],
+          "local_match": true,
+          "hit": 0,
+          "recall": 0.0,
+          "reciprocal_rank": 0,
+          "found": [
+            36,
+            58,
+            209,
+            179,
+            210
+          ],
+          "rank": null
+        },
+        {
+          "question": "What was consolidated net profit in FY2026?",
+          "expected_pages": [
+            167
+          ],
+          "local_match": true,
+          "hit": 0,
+          "recall": 0.0,
+          "reciprocal_rank": 0,
+          "found": [
+            231,
+            229,
+            179,
+            232,
+            192
+          ],
+          "rank": null
+        },
+        {
+          "question": "What was consolidated operating cash flow in FY2026?",
+          "expected_pages": [
+            172
+          ],
+          "local_match": true,
+          "hit": 0,
+          "recall": 0.0,
+          "reciprocal_rank": 0,
+          "found": [
+            24,
+            192,
+            171,
+            258,
+            275
+          ],
+          "rank": null
+        },
+        {
+          "question": "How much did consolidated revenue grow from FY2025 to FY2026?",
+          "expected_pages": [
+            167
+          ],
+          "local_match": true,
+          "hit": 0,
+          "recall": 0.0,
+          "reciprocal_rank": 0,
+          "found": [
+            161,
+            36,
+            209,
+            210,
+            163
+          ],
+          "rank": null
+        },
+        {
+          "question": "What were total consolidated current assets at March 31, 2026?",
+          "expected_pages": [
+            166
+          ],
+          "local_match": null,
+          "hit": 0,
+          "recall": 0.0,
+          "reciprocal_rank": 0,
+          "found": [
+            225,
+            231,
+            229,
+            226,
+            179
+          ],
+          "rank": null
+        }
+      ],
+      "hit": 0.0,
+      "recall": 0.0,
+      "reciprocal_rank": 0.0
+    },
+    "improved": {
+      "mode": "reranked",
+      "k": 5,
+      "count": 5,
+      "results": [
+        {
+          "question": "What was the consolidated revenue from operations in FY2026?",
+          "expected_pages": [
+            167
+          ],
+          "local_match": true,
+          "hit": 1,
+          "recall": 1.0,
+          "reciprocal_rank": 1.0,
+          "found": [
+            167,
+            36,
+            58,
+            209,
+            179
+          ],
+          "rank": 1
+        },
+        {
+          "question": "What was consolidated net profit in FY2026?",
+          "expected_pages": [
+            167
+          ],
+          "local_match": true,
+          "hit": 1,
+          "recall": 1.0,
+          "reciprocal_rank": 1.0,
+          "found": [
+            167,
+            167,
+            231,
+            229,
+            179
+          ],
+          "rank": 1
+        },
+        {
+          "question": "What was consolidated operating cash flow in FY2026?",
+          "expected_pages": [
+            172
+          ],
+          "local_match": true,
+          "hit": 1,
+          "recall": 1.0,
+          "reciprocal_rank": 1.0,
+          "found": [
+            172,
+            172,
+            24,
+            192,
+            171
+          ],
+          "rank": 1
+        },
+        {
+          "question": "How much did consolidated revenue grow from FY2025 to FY2026?",
+          "expected_pages": [
+            167
+          ],
+          "local_match": true,
+          "hit": 1,
+          "recall": 1.0,
+          "reciprocal_rank": 1.0,
+          "found": [
+            167,
+            161,
+            36,
+            209,
+            210
+          ],
+          "rank": 1
+        },
+        {
+          "question": "What were total consolidated current assets at March 31, 2026?",
+          "expected_pages": [
+            166
+          ],
+          "local_match": null,
+          "hit": 1,
+          "recall": 1.0,
+          "reciprocal_rank": 1.0,
+          "found": [
+            166,
+            166,
+            225,
+            231,
+            229
+          ],
+          "rank": 1
+        }
+      ],
+      "hit": 1.0,
+      "recall": 1.0,
+      "reciprocal_rank": 1.0
+    }
+  },
+  {
+    "company": "Infosys",
+    "filename": "Infosys FY2026",
+    "analysis": {
+      "success": true,
+      "message": "Report financial analysis completed.",
+      "statement_scope": "consolidated",
+      "currency": "INR",
+      "reporting_unit": "crore",
+      "reporting_multiplier": 10000000,
+      "comparison_compatibility": {
+        "currency": "inr",
+        "reporting_unit": "crore",
+        "reporting_multiplier": 10000000.0
+      },
+      "previous_year": {
+        "financial_year": 2025,
+        "financial_data": {
+          "current_assets": 97099.0,
+          "total_equity": 96203.0,
+          "operating_profit": null,
+          "revenue": 162990.0,
+          "net_profit": 26750.0,
+          "total_debt": null,
+          "current_liabilities": 42850.0,
+          "operating_cash_flow": 35694.0,
+          "total_assets": 148903.0,
+          "shareholders_equity": 95818.0
+        },
+        "sources": {
+          "current_assets": {
+            "page_number": 285,
+            "table_number": null,
+            "label": "Total current assets",
+            "source": "page_text_fallback",
+            "verified": false,
+            "confidence": "high",
+            "confidence_reason": "exact_label_primary_statement",
+            "validation_status": "unverified",
+            "warnings": [],
+            "currency": "INR",
+            "reporting_unit": "crore",
+            "reporting_multiplier": 10000000
+          },
+          "current_liabilities": {
+            "page_number": 286,
+            "table_number": null,
+            "label": "Total current liabilities",
+            "source": "page_text_fallback",
+            "verified": false,
+            "confidence": "high",
+            "confidence_reason": "exact_label_primary_statement",
+            "validation_status": "unverified",
+            "warnings": [],
+            "currency": "INR",
+            "reporting_unit": "crore",
+            "reporting_multiplier": 10000000
+          },
+          "net_profit": {
+            "page_number": 287,
+            "table_number": null,
+            "label": "Profit for the year",
+            "source": "page_text_fallback",
+            "verified": false,
+            "confidence": "high",
+            "confidence_reason": "exact_label_primary_statement",
+            "validation_status": "unverified",
+            "warnings": [],
+            "currency": "INR",
+            "reporting_unit": "crore",
+            "reporting_multiplier": 10000000
+          },
+          "operating_cash_flow": {
+            "page_number": 294,
+            "table_number": null,
+            "label": "Net cash generated by operating activities",
+            "source": "page_text_fallback",
+            "verified": false,
+            "confidence": "high",
+            "confidence_reason": "exact_label_primary_statement",
+            "validation_status": "unverified",
+            "warnings": [],
+            "currency": "INR",
+            "reporting_unit": "crore",
+            "reporting_multiplier": 10000000
+          },
+          "revenue": {
+            "page_number": 287,
+            "table_number": null,
+            "label": "Revenue from operations",
+            "source": "page_text_fallback",
+            "verified": false,
+            "confidence": "high",
+            "confidence_reason": "exact_label_primary_statement",
+            "validation_status": "unverified",
+            "warnings": [],
+            "currency": "INR",
+            "reporting_unit": "crore",
+            "reporting_multiplier": 10000000
+          },
+          "shareholders_equity": {
+            "page_number": 286,
+            "table_number": null,
+            "label": "Total equity attributable to equity holders of the Company",
+            "source": "page_text_fallback",
+            "verified": false,
+            "confidence": "high",
+            "confidence_reason": "exact_label_primary_statement",
+            "validation_status": "unverified",
+            "warnings": [],
+            "currency": "INR",
+            "reporting_unit": "crore",
+            "reporting_multiplier": 10000000
+          },
+          "total_assets": {
+            "page_number": 285,
+            "table_number": null,
+            "label": "Total assets",
+            "source": "page_text_fallback",
+            "verified": false,
+            "confidence": "high",
+            "confidence_reason": "exact_label_primary_statement",
+            "validation_status": "unverified",
+            "warnings": [],
+            "currency": "INR",
+            "reporting_unit": "crore",
+            "reporting_multiplier": 10000000
+          },
+          "total_equity": {
+            "page_number": 286,
+            "table_number": null,
+            "label": "Total equity",
+            "source": "page_text_fallback",
+            "verified": false,
+            "confidence": "high",
+            "confidence_reason": "exact_label_primary_statement",
+            "validation_status": "unverified",
+            "warnings": [],
+            "currency": "INR",
+            "reporting_unit": "crore",
+            "reporting_multiplier": 10000000
+          }
+        }
+      },
+      "current_year": {
+        "financial_year": 2026,
+        "financial_data": {
+          "current_assets": 103489.0,
+          "total_equity": 93297.0,
+          "operating_profit": null,
+          "revenue": 178650.0,
+          "net_profit": 29474.0,
+          "total_debt": null,
+          "current_liabilities": 52322.0,
+          "operating_cash_flow": 33986.0,
+          "total_assets": 155967.0,
+          "shareholders_equity": 92852.0
+        },
+        "sources": {
+          "current_assets": {
+            "page_number": 285,
+            "table_number": null,
+            "label": "Total current assets",
+            "source": "page_text_fallback",
+            "verified": false,
+            "confidence": "high",
+            "confidence_reason": "exact_label_primary_statement",
+            "validation_status": "unverified",
+            "warnings": [],
+            "currency": "INR",
+            "reporting_unit": "crore",
+            "reporting_multiplier": 10000000
+          },
+          "current_liabilities": {
+            "page_number": 286,
+            "table_number": null,
+            "label": "Total current liabilities",
+            "source": "page_text_fallback",
+            "verified": false,
+            "confidence": "high",
+            "confidence_reason": "exact_label_primary_statement",
+            "validation_status": "unverified",
+            "warnings": [],
+            "currency": "INR",
+            "reporting_unit": "crore",
+            "reporting_multiplier": 10000000
+          },
+          "net_profit": {
+            "page_number": 287,
+            "table_number": null,
+            "label": "Profit for the year",
+            "source": "page_text_fallback",
+            "verified": false,
+            "confidence": "high",
+            "confidence_reason": "exact_label_primary_statement",
+            "validation_status": "unverified",
+            "warnings": [],
+            "currency": "INR",
+            "reporting_unit": "crore",
+            "reporting_multiplier": 10000000
+          },
+          "operating_cash_flow": {
+            "page_number": 294,
+            "table_number": null,
+            "label": "Net cash generated by operating activities",
+            "source": "page_text_fallback",
+            "verified": false,
+            "confidence": "high",
+            "confidence_reason": "exact_label_primary_statement",
+            "validation_status": "unverified",
+            "warnings": [],
+            "currency": "INR",
+            "reporting_unit": "crore",
+            "reporting_multiplier": 10000000
+          },
+          "revenue": {
+            "page_number": 287,
+            "table_number": null,
+            "label": "Revenue from operations",
+            "source": "page_text_fallback",
+            "verified": false,
+            "confidence": "high",
+            "confidence_reason": "exact_label_primary_statement",
+            "validation_status": "unverified",
+            "warnings": [],
+            "currency": "INR",
+            "reporting_unit": "crore",
+            "reporting_multiplier": 10000000
+          },
+          "shareholders_equity": {
+            "page_number": 286,
+            "table_number": null,
+            "label": "Total equity attributable to equity holders of the Company",
+            "source": "page_text_fallback",
+            "verified": false,
+            "confidence": "high",
+            "confidence_reason": "exact_label_primary_statement",
+            "validation_status": "unverified",
+            "warnings": [],
+            "currency": "INR",
+            "reporting_unit": "crore",
+            "reporting_multiplier": 10000000
+          },
+          "total_assets": {
+            "page_number": 285,
+            "table_number": null,
+            "label": "Total assets",
+            "source": "page_text_fallback",
+            "verified": false,
+            "confidence": "high",
+            "confidence_reason": "exact_label_primary_statement",
+            "validation_status": "unverified",
+            "warnings": [],
+            "currency": "INR",
+            "reporting_unit": "crore",
+            "reporting_multiplier": 10000000
+          },
+          "total_equity": {
+            "page_number": 286,
+            "table_number": null,
+            "label": "Total equity",
+            "source": "page_text_fallback",
+            "verified": false,
+            "confidence": "high",
+            "confidence_reason": "exact_label_primary_statement",
+            "validation_status": "unverified",
+            "warnings": [],
+            "currency": "INR",
+            "reporting_unit": "crore",
+            "reporting_multiplier": 10000000
+          }
+        }
+      },
+      "indicators": {
+        "revenue_growth": 9.61,
+        "net_profit_margin": 16.5,
+        "operating_profit_margin": null,
+        "current_ratio": 1.98,
+        "debt_to_equity_ratio": null,
+        "operating_cash_flow_ratio": 0.65,
+        "return_on_equity": null,
+        "return_on_assets": 19.34,
+        "net_profit_growth": 10.18,
+        "asset_growth": 4.74,
+        "operating_cash_flow_growth": -4.79
+      },
+      "risk_checks": [
+        {
+          "risk": "Revenue Decline",
+          "status": "normal",
+          "observation": "No year-on-year revenue decline detected."
+        },
+        {
+          "risk": "Profitability Deterioration",
+          "status": "normal",
+          "observation": "Net profit margin did not decrease."
+        },
+        {
+          "risk": "Rising Leverage",
+          "status": "insufficient_data",
+          "observation": "Valid debt and positive equity data for both years is required."
+        },
+        {
+          "risk": "Cash-Flow Weakness",
+          "status": "warning",
+          "observation": "Operating cash flow is negative or below current liabilities."
+        }
+      ],
+      "risk_summary": {
+        "warnings": 1,
+        "normal": 2,
+        "insufficient_data": 1
+      },
+      "data_quality": {
+        "unverified_metrics": [
+          {
+            "financial_year": 2025,
+            "metric": "current_assets",
+            "page_number": 285
+          },
+          {
+            "financial_year": 2025,
+            "metric": "current_liabilities",
+            "page_number": 286
+          },
+          {
+            "financial_year": 2025,
+            "metric": "net_profit",
+            "page_number": 287
+          },
+          {
+            "financial_year": 2025,
+            "metric": "operating_cash_flow",
+            "page_number": 294
+          },
+          {
+            "financial_year": 2025,
+            "metric": "revenue",
+            "page_number": 287
+          },
+          {
+            "financial_year": 2025,
+            "metric": "shareholders_equity",
+            "page_number": 286
+          },
+          {
+            "financial_year": 2025,
+            "metric": "total_assets",
+            "page_number": 285
+          },
+          {
+            "financial_year": 2025,
+            "metric": "total_equity",
+            "page_number": 286
+          },
+          {
+            "financial_year": 2026,
+            "metric": "current_assets",
+            "page_number": 285
+          },
+          {
+            "financial_year": 2026,
+            "metric": "current_liabilities",
+            "page_number": 286
+          },
+          {
+            "financial_year": 2026,
+            "metric": "net_profit",
+            "page_number": 287
+          },
+          {
+            "financial_year": 2026,
+            "metric": "operating_cash_flow",
+            "page_number": 294
+          },
+          {
+            "financial_year": 2026,
+            "metric": "revenue",
+            "page_number": 287
+          },
+          {
+            "financial_year": 2026,
+            "metric": "shareholders_equity",
+            "page_number": 286
+          },
+          {
+            "financial_year": 2026,
+            "metric": "total_assets",
+            "page_number": 285
+          },
+          {
+            "financial_year": 2026,
+            "metric": "total_equity",
+            "page_number": 286
+          }
+        ],
+        "missing_metrics": [
+          "operating_profit",
+          "total_debt"
+        ],
+        "missing_metrics_by_year": {
+          "previous_year": [
+            "operating_profit",
+            "total_debt"
+          ],
+          "current_year": [
+            "operating_profit",
+            "total_debt"
+          ]
+        },
+        "available_metrics": {
+          "previous_year": [
+            "current_assets",
+            "total_equity",
+            "revenue",
+            "net_profit",
+            "current_liabilities",
+            "operating_cash_flow",
+            "total_assets",
+            "shareholders_equity"
+          ],
+          "current_year": [
+            "current_assets",
+            "total_equity",
+            "revenue",
+            "net_profit",
+            "current_liabilities",
+            "operating_cash_flow",
+            "total_assets",
+            "shareholders_equity"
+          ]
+        },
+        "metric_coverage": {
+          "previous_year": {
+            "available": 8,
+            "total": 10
+          },
+          "current_year": {
+            "available": 8,
+            "total": 10
+          }
+        },
+        "excluded_incompatible_records": [],
+        "extraction_status": "completed_with_table_data"
+      }
+    },
+    "cases": [
+      {
+        "question": "What was the consolidated revenue from operations in FY2026?",
+        "pages": [
+          287
+        ],
+        "expected": "178650"
+      },
+      {
+        "question": "What was consolidated net profit in FY2026?",
+        "pages": [
+          287
+        ],
+        "expected": "29474"
+      },
+      {
+        "question": "What was consolidated operating cash flow in FY2026?",
+        "pages": [
+          294
+        ],
+        "expected": "33986"
+      },
+      {
+        "question": "How much did consolidated revenue grow from FY2025 to FY2026?",
+        "pages": [
+          287
+        ],
+        "expected": "9.61%"
+      },
+      {
+        "question": "What were total consolidated current assets at March 31, 2026?",
+        "pages": [
+          285
+        ],
+        "expected": ""
+      }
+    ],
+    "benchmark": {
+      "mode": "lexical",
+      "k": 5,
+      "count": 5,
+      "results": [
+        {
+          "question": "What was the consolidated revenue from operations in FY2026?",
+          "expected_pages": [
+            287
+          ],
+          "local_match": true,
+          "hit": 0,
+          "recall": 0.0,
+          "reciprocal_rank": 0,
+          "found": [
+            174,
+            333,
+            275,
+            194,
+            33
+          ],
+          "rank": null
+        },
+        {
+          "question": "What was consolidated net profit in FY2026?",
+          "expected_pages": [
+            287
+          ],
+          "local_match": true,
+          "hit": 0,
+          "recall": 0.0,
+          "reciprocal_rank": 0,
+          "found": [
+            174,
+            81,
+            275,
+            337,
+            335
+          ],
+          "rank": null
+        },
+        {
+          "question": "What was consolidated operating cash flow in FY2026?",
+          "expected_pages": [
+            294
+          ],
+          "local_match": true,
+          "hit": 1,
+          "recall": 1.0,
+          "reciprocal_rank": 0.5,
+          "found": [
+            320,
+            294,
+            38,
+            174,
+            216
+          ],
+          "rank": 2
+        },
+        {
+          "question": "How much did consolidated revenue grow from FY2025 to FY2026?",
+          "expected_pages": [
+            287
+          ],
+          "local_match": true,
+          "hit": 0,
+          "recall": 0.0,
+          "reciprocal_rank": 0,
+          "found": [
+            174,
+            38,
+            281,
+            199,
+            275
+          ],
+          "rank": null
+        },
+        {
+          "question": "What were total consolidated current assets at March 31, 2026?",
+          "expected_pages": [
+            285
+          ],
+          "local_match": null,
+          "hit": 1,
+          "recall": 1.0,
+          "reciprocal_rank": 1.0,
+          "found": [
+            285,
+            330,
+            309,
+            251,
+            207
+          ],
+          "rank": 1
+        }
+      ],
+      "hit": 0.4,
+      "recall": 0.4,
+      "reciprocal_rank": 0.3
+    },
+    "improved": {
+      "mode": "reranked",
+      "k": 5,
+      "count": 5,
+      "results": [
+        {
+          "question": "What was the consolidated revenue from operations in FY2026?",
+          "expected_pages": [
+            287
+          ],
+          "local_match": true,
+          "hit": 1,
+          "recall": 1.0,
+          "reciprocal_rank": 1.0,
+          "found": [
+            287,
+            174,
+            275,
+            33
+          ],
+          "rank": 1
+        },
+        {
+          "question": "What was consolidated net profit in FY2026?",
+          "expected_pages": [
+            287
+          ],
+          "local_match": true,
+          "hit": 1,
+          "recall": 1.0,
+          "reciprocal_rank": 1.0,
+          "found": [
+            287,
+            287,
+            174,
+            81,
+            275
+          ],
+          "rank": 1
+        },
+        {
+          "question": "What was consolidated operating cash flow in FY2026?",
+          "expected_pages": [
+            294
+          ],
+          "local_match": true,
+          "hit": 1,
+          "recall": 1.0,
+          "reciprocal_rank": 1.0,
+          "found": [
+            294,
+            294,
+            320,
+            38,
+            174
+          ],
+          "rank": 1
+        },
+        {
+          "question": "How much did consolidated revenue grow from FY2025 to FY2026?",
+          "expected_pages": [
+            287
+          ],
+          "local_match": true,
+          "hit": 1,
+          "recall": 1.0,
+          "reciprocal_rank": 1.0,
+          "found": [
+            287,
+            174,
+            38,
+            281,
+            275
+          ],
+          "rank": 1
+        },
+        {
+          "question": "What were total consolidated current assets at March 31, 2026?",
+          "expected_pages": [
+            285
+          ],
+          "local_match": null,
+          "hit": 1,
+          "recall": 1.0,
+          "reciprocal_rank": 1.0,
+          "found": [
+            285,
+            330,
+            309,
+            251,
+            207
+          ],
+          "rank": 1
+        }
+      ],
+      "hit": 1.0,
+      "recall": 1.0,
+      "reciprocal_rank": 1.0
+    }
+  }
+]

@@ -1,0 +1,70 @@
+﻿# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Python virtual environments
+venv/
+.venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Uploaded financial reports
+data/reports/
+
+# FAISS vector database
+vector_store/
+*.faiss
+
+# Frontend dependencies
+node_modules/
+
+# Build files
+dist/
+build/
+
+# Log files
+*.log
+
+# IDE settings
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# FinScope local files
+.env
+.env.*
+*.env
+!.env.example
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+node_modules/
+dist/
+.vite/
+data/
+vector_store/
+*.faiss
+*.pdf
+*.sqlite*
+*.db
+*.db-*
+*.key
+*.pem
+*.log
+*.zip
+evaluation/runs/
+exports/
+# End FinScope local files
+
+/FinScope-AI/

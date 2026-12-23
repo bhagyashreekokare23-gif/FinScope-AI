@@ -1,0 +1,25 @@
+.fa-chat { max-width: 980px; margin: 0 auto; overflow-wrap: anywhere; color: #182849; }
+.fa-chat h2 { margin: 0 0 20px; font-size: 21px; }
+.fa-chat label, .fa-chat strong { font-size: 13px; font-weight: 700; }
+.fa-chat select, .fa-chat textarea { display: block; width: 100%; margin-top: 8px; padding: 13px; border: 1px solid #cdd7e9; border-radius: 10px; font-family: inherit; font-size: 14px; line-height: 1.6; color: inherit; background: white; resize: vertical; }
+.fa-prompts, .fa-actions, .fa-pages { display: flex; gap: 9px; flex-wrap: wrap; align-items: center; margin: 16px 0; }
+.fa-chat button, .fa-pages a { padding: 9px 12px; font-size: 13px; background: #eff4ff; color: #224ebd; border: 1px solid #dce7ff; border-radius: 9px; text-align: left; }
+.fa-chat button:hover, .fa-pages a:hover { background: #dfeaff; }
+.fa-actions { justify-content: space-between; }
+.fa-actions button, .fa-actions button:hover { background: #315ee8; color: white; padding: 11px 22px; font-weight: 600; }
+.fa-chat button:disabled { opacity: .6; cursor: default; }
+.fa-chat small, .fa-pages span { color: #57667f; font-size: 12px; line-height: 1.6; }
+.fa-chat p { font-size: 14px; line-height: 1.7; white-space: pre-wrap; }
+.fa-chat [role=alert] { color: #a12c23; }
+.fa-entry { border-top: 1px solid #e1e7f1; padding: 6px 0 15px; }
+.fa-question { background: #edf3ff; border-radius: 14px 14px 3px 14px; padding: 12px 16px; width: fit-content; max-width: 90%; margin-left: auto; }
+.fa-answer { margin-top: 6px; }
+
+.fa-answer { font-size: 14px; line-height: 1.65; }
+.fa-answer p { margin: 9px 0; }
+.fa-answer ul { margin: 8px 0 16px; padding-left: 21px; }
+.fa-answer li { margin: 5px 0; }
+.fa-answer li::marker { color: #4268e8; }
+.fa-answer strong { font-size: inherit; }
+.fa-answer em { color: #506078; }
+.fa-answer a { color: #2454b8; white-space: nowrap; text-underline-offset: 3px; }

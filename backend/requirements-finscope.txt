@@ -1,0 +1,13 @@
+fastapi
+uvicorn[standard]
+python-multipart
+python-dotenv
+PyMuPDF
+pydantic>=2
+numpy
+scikit-learn
+faiss-cpu
+rank-bm25
+sentence-transformers
+google-genai
+httpx
